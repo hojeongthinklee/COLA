@@ -1,0 +1,8 @@
+# Host-side Python packages for the dataset, experiment and plotting scripts (tested versions).
+# Converting models with llama.cpp/convert_hf_to_gguf.py needs llama.cpp/requirements.txt as well.
+datasets==5.0.0
+tokenizers==0.22.2
+numpy==2.2.6
+opencv-python==5.0.0
+Pillow==12.2.0
+matplotlib==3.10.9

@@ -1,0 +1,12 @@
+# Ablation at the 4B knee memory point (2026-11-10): the memory of N10_ours (26 resident + 4 slots = 30 layer-sized
+# buffers), GSM8K eval10 (EVALSET=eval10, first 10 of eval30), default reader (pr) unless noted. Built up one component at a time:
+#   a0 none       : 8 back-contiguous layers, 2 slots, no PREFLUSH       (= N10_lever)
+#   a1 +flush     : same, PREFLUSH
+#   a2 +placement : 8 evenly spaced layers (N8_ours list), 2 slots, PREFLUSH
+#   a3 +S*        : 10 evenly spaced layers (N10_ours list), 4 slots, PREFLUSH  (same memory: +2 slots, +2 streamed)
+#   a4 ours       : a3 with the 3 MiB window reader (= N10_ours), for reference
+4b abl_a0 gsm8k 28-35 2 0 pr spec -
+4b abl_a1 gsm8k 28-35 2 1 pr spec -
+4b abl_a2 gsm8k 2,6,11,15,20,24,29,33 2 1 pr spec -
+4b abl_a3 gsm8k 1,5,9,12,16,19,23,27,30,34 4 1 pr spec -
+4b abl_a4 gsm8k 1,5,9,12,16,19,23,27,30,34 4 1 win spec -

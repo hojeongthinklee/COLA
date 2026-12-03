@@ -1,0 +1,5 @@
+{
+  "_note": "Lever (the paper's own system), tok/s supplied by the user (2026-10-30). Memory budget = all target layers streamed with 2 slots; placed at the ours all-layers point minus (S* - 2) slots of one layer each (spec/plot_final.py).",
+  "4b": {"gsm8k": 3.82, "humaneval": 4.92, "mtbench": 3.33},
+  "8b": {"gsm8k": 2.23, "humaneval": 2.72, "mtbench": 2.13}
+}
