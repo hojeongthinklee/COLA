@@ -1,0 +1,22 @@
+{
+  "note": "Environment of the harness inside the LLM app. '@name' = a file in the app's files directory. The streamed layers, slots, cache directory, read method and the harness arguments are added per model and read method by apk_engine.configuration.",
+  "env": {
+    "LLAMA_NCTX": "8192",
+    "LLAMA_NCTX_DRAFT": "8192",
+    "LLAMA_DRAFT_NUBATCH": "32",
+    "LLAMA_NO_EOG_STOP": "1",
+    "LLAMA_ROUND_LOG": "1",
+    "LLAMA_DECODE_GATE": "@go",
+    "LLAMA_STOP_FILE": "@stop",
+    "LLAMA_PAUSE_FILE": "@pause",
+    "GGML_OPENCL_Q4_0_GEMM_SPLITK": "auto",
+    "GGML_OPENCL_F16_GQA_FOLD": "1",
+    "GGML_OPENCL_F16_STRIDED_A": "1",
+    "GGML_OPENCL_F16_BN16": "1",
+    "GGML_OPENCL_Q6K_GEMM": "1",
+    "GGML_OPENCL_TRANS_WEIGHT_MAX_ELEMS": "1000000000",
+    "GGML_OPENCL_STREAM_XFORM_CACHE": "1",
+    "GGML_OPENCL_STREAM_PREFLUSH": "1",
+    "GGML_OPENCL_STREAM_TIMELINE": "@timeline.csv"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "package": "com.miHoYo.GenshinImpact",
+  "dimensions": [
+    2340,
+    1080
+  ],
+  "clock": [
+    1085125007737,
+    1793980848632
+  ],
+  "sha256": "0f39e295d23182347b9f2e332a4d3108c265b6a8a0049afaf4661e54e351e796",
+  "label": "genshin",
+  "route_confirmed": false
+}

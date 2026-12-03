@@ -1,0 +1,49 @@
+{
+  "created": "2026-11-10T11:40:12.545397+09:00",
+  "definition": "Start Race input trigger to first native recorded race-scene frame; no timer subtraction",
+  "phone": "SM-S931N",
+  "screenshot_dimensions": [
+    2340,
+    1080
+  ],
+  "screenrecord_size": [
+    540,
+    1200
+  ],
+  "record_seconds": 30,
+  "decoded_crop": "scale=270:600,crop=270:124:0:238,scale=160:74 RGB",
+  "source_video": "scene_diag.mp4 (one recorded STK track load on the S25; not part of this repository)",
+  "source_video_sha256": "a067295b92636625dc0f6f0838b12067ef6da0786262bb92c86e6f810dca9fd8",
+  "manual_first_race_frame": 171,
+  "negative_frames": [
+    0,
+    169,
+    170,
+    "black"
+  ],
+  "positive_frames": [
+    171,
+    183,
+    195,
+    207,
+    219,
+    231,
+    243,
+    255,
+    267,
+    279,
+    291,
+    303,
+    315,
+    327,
+    339,
+    411,
+    651,
+    891
+  ],
+  "review": "Frame 170 is the checkered loading screen; frame 171 is the first Black Forest race scene, before camera intro/countdown. Contact sheet reviewed.",
+  "max_race_mae": 24,
+  "minimum_margin": 10,
+  "sha256": "3dfe202c578209a109d1a4998d1aed80f5753b2fc1b8535d8b935591a7c43cbc",
+  "native_frame_count": 3508
+}

@@ -1,0 +1,184 @@
+{
+  "serial": "",
+  "package": "cola.llmapp",
+  "apk": "build-apk/llmapp.apk",
+  "cola_dir": "/data/local/tmp/cola",
+  "bin_dir": "{cola_dir}/bin",
+  "prompts_dir": "{cola_dir}/prompts/eval30",
+  "remote": "{cola_dir}/app_latency",
+  "prompt": "{cola_dir}/prompts/eval30/gsm8k/gsm8k_1.txt",
+  "cache": {
+    "4b": "{cola_dir}/cache/4b/full",
+    "8b": "{cola_dir}/cache/8b/full"
+  },
+  "cache_file": "clstream_xform_cap64_7pos.cache",
+  "app_cache_dir": {
+    "4b": "cache",
+    "8b": "cache8b"
+  },
+  "ours": {
+    "inflight": 2,
+    "piece_MiB": 1,
+    "order": "shuffle"
+  },
+  "cache_mode": "reboot-cold",
+  "repeats": 1,
+  "skin_gate_C": 29.0,
+  "decode_start_max_C": 29.0,
+  "trial_skin_gate_C": 29.0,
+  "wake_margin_C": 0.0,
+  "cool_timeout_s": 900,
+  "prefill_timeout_s": 300,
+  "settle_s": 5,
+  "boot_settle_s": 60,
+  "background_ready_timeout_s": 180,
+  "timeline_drain_timeout_s": 90,
+  "drain_stream_timeline": true,
+  "cpu_boundary_snapshots": true,
+  "context": 8192,
+  "gpu_nominal_Hz": 1200000000,
+  "cpu_nominal_kHz": [
+    3532800,
+    4473600
+  ],
+  "gates": {
+    "wread": {
+      "COLA_GATE_SKIN_DC": 280,
+      "COLA_GATE_CPU_MC": 33000,
+      "COLA_GATE_BATTERY_DC": 300
+    },
+    "ablation": {
+      "COLA_GATE_SKIN_DC": 291
+    }
+  },
+  "models": {
+    "4b": {
+      "streamed": 18,
+      "slots": 3,
+      "total_layers": 36,
+      "budget": 15,
+      "target": "{cola_dir}/models/Qwen3-4B-Q4_0.gguf",
+      "draft": "{cola_dir}/models/Qwen3-4B-DFlash-Q4fc16.gguf"
+    },
+    "8b": {
+      "streamed": 32,
+      "slots": 3,
+      "total_layers": 32,
+      "budget": 9,
+      "target": "{cola_dir}/models/Llama-3.1-8B-Q4_0-embQ8_0.gguf",
+      "draft": "{cola_dir}/models/Llama-3.1-8B-DFlash-Q4fc16.gguf"
+    }
+  },
+  "apps": {
+    "message_launch": {
+      "package": "com.samsung.android.messaging"
+    },
+    "message_open": {
+      "package": "com.samsung.android.messaging",
+      "thread_uri": "content://mms-sms/conversations/22",
+      "reference": "references/message_open.png",
+      "roi": [
+        0.08,
+        0.32,
+        0.92,
+        0.82
+      ],
+      "match_mae": 8,
+      "record_seconds": 12
+    },
+    "gallery": {
+      "package": "com.sec.android.gallery3d",
+      "album_uri": "content://media/external/images/media?bucketId=-1504688267",
+      "launch_action": "com.android.gallery.action.SHORTCUT_ALBUM_VIEW",
+      "album_id": -1504688267
+    },
+    "whisper": {
+      "binary": "{cola_dir}/whisper/whisper-loadtime",
+      "model": "{cola_dir}/whisper/ggml-small.bin"
+    },
+    "stk_start": {
+      "package": "org.supertuxkart.stk",
+      "reference": "references/stk_start_s25_20261111_evening.png",
+      "roi": [
+        0.08,
+        0.5,
+        0.92,
+        0.75
+      ],
+      "match_mae": 8.0,
+      "timeout_s": 90,
+      "record_seconds": 18,
+      "record_pre_s": 2,
+      "record_post_s": 16
+    },
+    "stk_track": {
+      "package": "org.supertuxkart.stk",
+      "reference": "references/stk_track_s25_20261111_evening.png",
+      "roi": [
+        0.72,
+        0.75,
+        0.95,
+        0.94
+      ],
+      "match_mae": 8.0,
+      "route_calibrated": true,
+      "route": [
+        [
+          0.3034188034188034,
+          0.5833333333333334
+        ],
+        [
+          0.8589743589743589,
+          0.8425925925925926
+        ],
+        [
+          0.20512820512820512,
+          0.6898148148148148
+        ],
+        [
+          0.07692307692307693,
+          0.75
+        ]
+      ],
+      "start_tap": [
+        0.7991452991452992,
+        0.8564814814814815
+      ],
+      "record_seconds": 17,
+      "scene_model": "references/stk_track_scene_s25_20261110.npz",
+      "record_pre_s": 2,
+      "record_post_s": 15,
+      "require_zero_ai": true,
+      "ai_zero_roi": [
+        0.094,
+        0.663,
+        0.116,
+        0.708
+      ],
+      "ai_zero_match_mae": 5,
+      "ai_decrease_tap": [
+        0.04700854700854701,
+        0.6851851851851852
+      ]
+    },
+    "genshin": {
+      "package": "com.miHoYo.GenshinImpact",
+      "reference": "references/genshin.png",
+      "roi": [
+        0.437,
+        0.432,
+        0.565,
+        0.492
+      ],
+      "match_mae": 15,
+      "timeout_s": 150,
+      "reference_mode": "white-mask",
+      "fps": 30
+    }
+  },
+  "seqtest": {
+    "stream_file": "{cola_dir}/cache/8b/full/clstream_xform_cap64_7pos.cache",
+    "probe_file": "{cola_dir}/models/Llama-3.1-8B-Q4_0-embQ8_0.gguf",
+    "second_stream_file": "{cola_dir}/models/Qwen3-4B-Q4_0.gguf"
+  }
+}

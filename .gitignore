@@ -1,0 +1,22 @@
+# build artifacts
+llama.cpp/build*/
+build*/
+
+# third-party build deps (OpenCL headers / ICD loader)
+/deps/
+
+# experiment outputs (host-side copies of device results)
+/results/
+
+# python
+__pycache__/
+*.pyc
+
+# generated prompts (datasets/make_*.py)
+/datasets/prompts/
+
+# APK build output (tools/build_apks.sh)
+/build-apk/
+
+# S25 host scripts: site settings and the clock helper build
+/scripts/host/config.local.json
