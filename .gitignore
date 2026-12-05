@@ -17,6 +17,3 @@ __pycache__/
 
 # APK build output (tools/build_apks.sh)
 /build-apk/
-
-# demo videos (uploaded to the README as GitHub attachments, not kept in the repo)
-/demo/

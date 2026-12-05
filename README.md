@@ -4,17 +4,17 @@
 While an LLM keeps decoding in the background, the user multitasks in another app (Qwen3-4B, Snapdragon 8 Gen 3 Mobile
 HDK). Each video compares the app's latency without LLM, and with background LLM decoding (Baseline vs. Ours).
 
-**Genshin Impact: app launch**
+**Genshin Impact: app launch** [[Download](demo/demo_genshin.mp4)]
 
-https://github.com/user-attachments/assets/e2abaf41-fe09-465b-9fe7-ad33299e7207
+https://github.com/user-attachments/assets/e5586857-00d7-4a7f-8032-f529e06d76a1
 
-**SuperTuxKart: race loading**
+**SuperTuxKart: race track loading** [[Download](demo/demo_stk_track.mp4)]
 
-https://github.com/user-attachments/assets/75e79fd4-480d-42d4-9fe4-eed458cafa8f
+https://github.com/user-attachments/assets/bcb40bda-a0c1-4eef-a019-c3f6f5073d39
 
-**Gallery: app launch**
+**Gallery: app launch** [[Download](demo/demo_gallery.mp4)]
 
-https://github.com/user-attachments/assets/682ef20f-b9ce-4766-978f-4123dc56b8bf
+https://github.com/user-attachments/assets/778251d7-4f71-48bb-b249-8e4de9917fb9
 
 ---
 
